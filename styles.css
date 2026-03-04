@@ -1,0 +1,1236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background-color: #f9f9fb;
+    color: #1d1d1f;
+}
+
+
+
+
+
+/* Navigation */
+.nav-global {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: saturate(180%) blur(20px);
+    position: sticky;
+    
+    z-index: 9999;
+}
+
+.nav-content {
+    max-width: 1030px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 44px;
+}
+
+.nav-item {
+    flex: 0 0 auto;
+    position: relative;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, .8);
+    text-decoration: none;
+    font-size: 12px;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+    display: flex;
+    align-items: center;
+    height: 44px;
+    padding: 0 8px;
+}
+
+.nav-link:hover {
+    opacity: 1;
+}
+
+.nav-logo svg {
+    width: 16px;
+    height: 44px;
+}
+
+.nav-search svg {
+    width: 15px;
+    height: 44px;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 44px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: saturate(180%) blur(20px);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+    max-height: 0;
+    overflow: hidden;
+}
+
+.nav-item.has-dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    max-height: 600px;
+}
+
+.dropdown-content {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 48px 22px 56px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+}
+
+.dropdown-section h3 {
+    font-size: 12px;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 16px;
+    opacity: 0.6;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.dropdown-section ul {
+    list-style: none;
+}
+
+.dropdown-section li {
+    margin-bottom: 10px;
+}
+
+.dropdown-section a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1.7;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+    display: block;
+}
+
+.dropdown-section a:hover {
+    opacity: 1;
+}
+
+/* Header */
+.newsroom-header {
+            background: white;
+             position: sticky;
+            top: 0;
+             z-index: 999;
+            transition: all 0.3s ease;
+             backdrop-filter: none; /* default tidak blur */
+        }
+        .newsroom-header.scrolled {
+    background: rgba(255, 255, 255, 0.72); /* transparan */
+    backdrop-filter: saturate(180%) blur(20px); 
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1); /* tambahan biar lebih real */
+}
+
+        .newsroom-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 13px 48px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .newsroom-title {
+            font-size: 21px;
+            font-family: "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+            cursor: default;
+            color: #1d1d1f;
+            font-weight: 600;
+            line-height: 1.14286;
+            letter-spacing: .011em;
+        }
+
+        .newsroom-actions {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .klereng {
+            font-size: 10px;
+            color: #1a1a1a
+        }
+        .klereng:hover{
+           transition: 0.2s;
+            color: #06c;
+        }
+        .newsroom-actions a {
+        
+            text-decoration: none;
+            font-size: 11px;
+        }
+
+        .search-btn {
+            border: none;
+            background: rgba(255, 255, 255, 0.72); /* transparan */
+            background: rgba(255, 255, 255, 0.72); /* transparan */
+    backdrop-filter: saturate(180%) blur(20px); 
+    -webkit-backdrop-filter: saturate(180%) blur(20px);}
+        
+
+        
+
+        .apple-services {
+            color: #1d1d1f;
+            font-size: 14px;
+            text-decoration: none;
+            font-weight: 400;
+            transition: color 0.2s;
+        }
+
+        .apple-services:hover {
+            color: #06c;
+        }
+
+        .search-container {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #86868b;
+            font-size: 14px;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .search-container:hover {
+            color: #1d1d1f;
+        }
+
+        .search-icon {
+            width: 10px;
+            height: 10px;
+        }
+        .hero-cta {
+  display: inline-block;
+  background: #e8e8ed;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 1000px;
+  text-decoration: none;
+  
+
+  transition: background 0.3s ease;
+}
+
+
+.hero-cta:hover {
+  background: #d2d2d7;}
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 15px 20px;
+            }
+
+            .newsroom-title {
+                font-size: 12px;
+            }
+
+            .apple-services {
+                font-size: 13px;
+            }
+
+            .search-container {
+                font-size: 13px;
+            }
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 29px 130px;
+            margin-bottom: 40px;
+        }
+
+        h1.main-title {
+            font-size: 35px;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-top: 40px;
+            margin-bottom: 30px;
+            letter-spacing: -1px;
+        }
+
+        .news-card-wrapper {
+            margin-bottom: 40px;
+        }
+
+        .bottom-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        /* News Card (Left Side) - Horizontal Layout */
+        .news-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.15);
+        }
+
+        .news-image {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .news-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .news-card:hover .news-image img {
+            transform: scale(1.05);
+        }
+
+        .news-content {
+            padding: 60px 60px 60px 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .category {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #6366f1;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .news-title {
+            font-size: 20px;
+            font-weight: 800;
+            color: #1a1a1a;
+            line-height: 1.2;
+            margin-bottom: 30px;
+            letter-spacing: -0.5px;
+        }
+
+        .meta-info {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #6b7280;
+            font-size: 15px;
+            margin-top: auto;
+        }
+
+        .meta-info svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        /* Hero Section (Bottom Left) */
+        .hero-card {
+    background: white;
+    border-radius: 28px;
+    overflow: hidden;
+    position: relative;
+    min-height: 480px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* Background image */
+.hero-background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.hero-card:hover .hero-background {
+    transform: scale(1.05);
+}
+
+
+
+.hero-card {
+            background: white;
+            border-radius: 28px;
+            overflow: hidden;
+            position: relative;
+            min-height: 480px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            cursor: pointer;
+        }
+
+        /* Background image */
+        .hero-background {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .hero-card:hover .hero-background {
+            transform: scale(1.05);
+        }
+
+        /* Gradient overlay - lebih smooth seperti Apple */
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                to bottom,
+                transparent 0%,
+                transparent 20%,
+                rgba(0, 0, 0, 0.4) 45%,
+                rgba(0, 0, 0, 0.7) 70%,
+                rgba(0, 0, 0, 0.85) 100%
+            );
+            z-index: 1;
+        }
+
+        /* Content - posisi di bawah, tidak menutupi subjek */
+         /* Content - posisi di bawah, tidak menutupi subjek */
+        .hero-content {
+            position: absolute;
+            bottom: 48px;
+            left: 48px;
+            right: 48px;
+            
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 75%; /* Agar teks rapi dan tidak terlalu lebar */
+        }
+
+        /* Label kecil di atas */
+        .hero-label {
+            font-size: 13px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.95);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Judul utama */
+        .hero-title {
+            font-size: 20px;
+            line-height: 1.2;
+            font-weight: 700;
+            color: #ffffff;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Tanggal */
+        .hero-date {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 500;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-content {
+                bottom: 30px;
+                left: 30px;
+                right: 30px;
+                max-width: 85%;
+            }
+
+            .hero-title {
+                font-size: 26px;
+            }
+
+            .hero-label {
+                font-size: 12px;
+            }
+
+            .hero-date {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-card {
+                border-radius: 20px;
+                min-height: 400px;
+            }
+
+            .hero-content {
+                bottom: 24px;
+                left: 24px;
+                right: 24px;
+                max-width: 90%;
+            }
+
+            .hero-title {
+                font-size: 22px;
+            }
+        }
+
+        /* Apple Press Card (Right Side) */
+        .apple-card {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .apple-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .apple-logo-section {
+            width: 100%;
+            height: 267.33px;
+            background: #f5f5f7;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .apple-logo {
+            width: 90px;
+            height: 90px;
+            fill: #1d1d1f;
+        }
+
+        .apple-content {
+            padding: 40px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .apple-category {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #86868b;
+            margin-bottom: 16px;
+        }
+
+        .apple-title {
+            font-size: 21x;
+            font-weight: 700;
+            color: #1d1d1f;
+            line-height: 1.2;
+            margin-bottom: auto;
+            letter-spacing: -0.5px;
+        }
+
+        .apple-date {
+            font-size: 17px;
+            color: #86868b;
+            margin-top: 24px;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 267.33px;
+            overflow: hidden;
+            background: #f5f5f7;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .apple-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+
+        /* Small Cards Section */
+        .small-cards-section {
+            margin-top: 60px;
+        }
+
+        .small-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 36px;
+        }
+
+        .small-cards-grid .apple-card {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .small-cards-grid .apple-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .small-cards-grid .product-image {
+            height: 200px;
+        }
+
+        .small-cards-grid .apple-content {
+            padding: 30px;
+        }
+
+        .small-cards-grid .apple-title {
+            font-size: 21px;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .small-cards-grid .apple-category {
+            font-size: 12px;
+            margin-bottom: 12px;
+        }
+
+        .small-cards-grid .apple-date {
+            font-size: 15px;
+            margin-top: 16px;
+        }
+
+
+        /* Responsive Design */
+            @media (max-width: 968px) {
+                .news-card {
+                    grid-template-columns: 1fr;
+                    gap: 0;
+                }
+
+                .news-content {
+                    padding: 40px;
+                }
+
+                .bottom-grid {
+                    grid-template-columns: 1fr;
+                    gap: 30px;
+                }
+
+                .small-cards-grid {
+                    grid-template-columns: 1fr;
+                    gap: 30px;
+                }
+
+                .news-cards-grid {
+                    grid-template-columns: repeat(2, 1fr);
+                    gap: 24px;
+                }
+
+                h1.main-title {
+                    font-size: 36px;
+                }
+
+                .news-title {
+                    font-size: 32px;
+                }
+
+                .hero-title {
+                    font-size: 32px;
+                }
+
+                .apple-title {
+                    font-size: 28px;
+                }
+            }
+
+            @media (max-width: 768px) {
+            body {
+                padding: 40px 20px;
+            }
+
+            h1.main-title {
+                font-size: 32px;
+                margin-bottom: 30px;
+            }
+
+            .news-image,
+            .apple-logo-section {
+                height: 300px;
+            }
+
+            .news-content,
+            .apple-content {
+                padding: 30px;
+            }
+
+            .hero-content {
+                padding: 40px 30px;
+                min-height: 400px;
+            }
+
+            .news-title,
+            .apple-title {
+                font-size: 24px;
+            }
+
+            .hero-title {
+                font-size: 26px;
+            }
+
+            .apple-logo {
+                width: 70px;
+                height: 70px;
+            }
+        }
+
+        /* Section Wrapper */
+.apple-stories-section {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 60px 130px 90px;
+    background-color: #ffff; 
+   
+}
+/* -------------------------------- stories -------------------------------- */
+        .ast-container {
+            text-align: center;
+            
+           
+        }
+
+        .ast-logo-title-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 0px;
+        }
+
+        .ast-apple-logo {
+            width: 30px;
+            height: 30px;
+            position: relative;
+        }
+
+        .ast-apple-logo svg {
+            width: 100%;
+            height: 100%;
+            fill: #1d1d1f;
+
+        }
+
+        .ast-main-title {
+            font-size: 40px;
+            font-weight: 550;
+            color: #1d1d1f;
+            
+        }
+
+        .ast-subtitle-text {
+            font-size: 15px;
+            font-weight: 700;
+            color: #1d1d1f;
+            line-height: 1.5;
+            margin-top: 9px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .ast-apple-logo {
+                width: 48px;
+                height: 48px;
+            }
+
+            .ast-main-title {
+                font-size: 48px;
+            }
+
+            .ast-subtitle-text {
+                font-size: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .ast-apple-logo {
+                width: 36px;
+                height: 36px;
+            }
+
+            .ast-main-title {
+                font-size: 36px;
+            }
+
+            .ast-subtitle-text {
+                font-size: 18px;
+            }
+        }
+
+
+/* -------------------------------- HERO -------------------------------- */
+
+.stories-hero-card {
+    position: relative;
+    border-radius: 36px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.stories-hero-image {
+    width: 100%;
+    
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.stories-hero-card:hover .stories-hero-image {
+    transform: scale(1.05);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+}
+
+/* Overlay */
+.stories-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0) 10%, rgba(0,0,0,0.65) 110%);
+}
+
+/* Text on Hero */
+.stories-hero-content {
+    position: absolute;
+    left: 30px;
+    bottom: 35px;
+    color: white;
+}
+.kerang{
+    font-size: 35px;
+}
+.stories-tag {
+    background: #0a84ff;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.stories-date {
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+/* -------------------------- GRID 3 CARDS -------------------------- */
+
+.stories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Card container */
+.stories-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+/* Only image pop-up */
+.stories-card-img {
+    width: 100%;
+    
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.stories-card:hover .stories-card-img {
+    transform: scale(1.05);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.20);
+}
+
+/* Overlay */
+.stories-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0) 1%, rgba(0,0,0,0.7) 100%);
+}
+
+/* Card text */
+.stories-card-content {
+    position: absolute;
+    left: 22px;
+    bottom: 25px;
+    color: white;
+}
+
+.stories-card-tag {
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+.creatives { background: #d28314; }
+.communities { background: #d0542d; }
+.sports { background: #6e6e73; }
+
+.stories-card-date {
+    margin-top: 10px;
+    opacity: 0.85;
+}
+/* Make cards longer horizontally */
+.stories-card {
+    position: relative;
+    
+    overflow: hidden;
+    cursor: pointer;
+    height: 350px; /* <<< kunci agar card memanjang */
+}
+
+/* Image fill & crop */
+.stories-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.stories-card:hover .stories-card-img {
+    transform: scale(1.05);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.20);
+}
+
+
+/* Responsive */
+@media (max-width: 1000px) {
+    .stories-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+  .anr-container {
+    width: 100%;
+    margin: auto;
+    padding: 40px 135px;
+    margin-top: 20px;
+  }
+
+  .anr-title {
+    font-size: 28px;
+    margin-bottom: 50px;
+  }
+
+  .anr-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+
+  .anr-divider {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #d0d0d0;
+    margin: 40px 0;
+  }
+
+  .anr-card {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .anr-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 15px;
+  }
+
+  .anr-text small {
+    color: #777;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 12px;
+  }
+
+  .anr-text h3 {
+    margin: 10px 0;
+    font-size: 20px;
+    line-height: 1.3;
+  }
+
+  .anr-text p {
+    color: #555;
+    margin-top: 5px;
+  }
+
+  .anr-archive {
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 20px;
+  }
+
+  .anr-archive-btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #e9e9ed;
+    border-radius: 40px;
+    font-size: 18px;
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease-in-out;
+  }
+
+  .anr-archive-btn:hover {
+    background: #d2d2d7;
+    
+  }
+
+  .header {
+            background-color: #f5f5f7;
+            padding: 20px 0;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            height: 44px;
+            gap: 8px;
+        }
+
+        .apple-logo {
+            fill: #1d1d1f;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+
+        .apple-logo:hover {
+            opacity: 0.7;
+        }
+
+        .breadcrumb {
+            color: #86868b;
+            font-size: 17px;
+            font-weight: 400;
+        }
+
+        .newsroom-text {
+            color: #1d1d1f;
+            font-size: 12px;
+            font-weight: 400;
+            letter-spacing: -0.01em;
+        }
+/* Footer */
+        .footer {
+            
+            padding: 20px 0 ;
+            
+        }
+
+        .footer-content {
+            max-width: 890px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            padding: 0 2px;
+        }
+
+        .footer-column {
+            color: #1d1d1f;
+        }
+
+        .footer-breadcrumb-container {
+            max-width: 930px;
+            margin: 0 auto;
+            padding: 0 22px;
+            margin-bottom: 20px;
+        }
+
+        .footer-breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 12px;
+            color: #1d1d1f;
+        }
+
+        .footer-breadcrumb a {
+            color: #424245;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-breadcrumb .arrow {
+            color: #86868b;
+        }
+
+        .footer-breadcrumb .text {
+            color: #1d1d1f;
+        }
+
+        .footer-breadcrumb svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .footer-column h3 {
+            font-size: 11px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #1d1d1f;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 4px;
+        }
+
+        .footer-column ul li a {
+            color: #424245;
+            text-decoration: none;
+            font-size: 11px;
+            line-height: 1.33337;
+        }
+
+        .footer-column ul li a:hover {
+            text-decoration: underline;
+        }
+
+        .retailer-container {
+    max-width: 930px;
+    margin: 10px auto;     /* Memperbesar jarak agar lebih mirip gambar */
+    padding: 0 22px;
+    text-align: start;    /* Agar teks berada di tengah */
+    font-size: 12px;
+}
+
+.retailer-link {
+    color: #06c;
+    text-decoration: none;
+}
+
+.retailer-link:hover {
+    text-decoration: underline;
+}
+
+.retailer-text {
+    color: #424245;           /* Warna teks normal */
+    margin-left: 4px;      /* Jeda kecil agar natural */
+}
+
+
+        .footer-bottom {
+            max-width: 930px;
+            margin: 0 auto;
+            padding: 15px 22px 0;
+            border-top: 1px solid #d2d2d7;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 11px;
+            color: #86868b;
+            padding-top: 20px;
+        }
+
+        .footer-legal {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .footer-legal a {
+            color: #424245;
+            text-decoration: none;
+        }
+
+        .footer-legal a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-legal span {
+            color: #d2d2d7;
+        }
+
+        @media (max-width: 768px) {
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .footer-region a {
+    color: #424245;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+.footer-region a:hover {
+    text-decoration: underline;
+}
